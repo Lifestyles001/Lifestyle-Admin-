@@ -1,5 +1,5 @@
 // Apps Script Web App ka URL yahan quotes ke andar paste karein (/exec wala link)
-const API = 'https://script.google.com/macros/s/AKfycbzvvm0cQBD_vcLgyTWXcVywjo1619YciEY1reLRuV27zGdCT6hGh1nsHjeG4LMvf16HSg/exec';
+const API = 'https://script.google.com/macros/s/AKfycbz0HHRApLn3glsLGc90yoaG5nyUliZn5s3-tTUepxRNBvKysOdsXLoNEoJsS-u1KAl91A/exec';
 
 let pass = sessionStorage.getItem('wp') || '', D = {}, tab = 'Dashboard', q = '', range = 'all';
 const $ = id => document.getElementById(id);
