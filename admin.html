@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin Panel</title>
+<link rel="stylesheet" href="admin.css?v=3">
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div>
+
+<div id="login" class="login glass" hidden>
+  <h2>Owner Login</h2>
+  <input id="pw" type="password" placeholder="Password" autocomplete="current-password">
+  <button class="btn" style="width:100%;margin-top:12px" onclick="doLogin()">Login</button>
+  <div class="err" id="lerr"></div>
+  <a href="#" style="display:block;margin-top:14px;font-size:.9rem" onclick="forgot();return false">Forgot password?</a>
+</div>
+
+<div id="app" hidden>
+  <div class="top glass">
+    <div class="row"><h1 style="flex:1">Admin Panel</h1>
+      <button class="btn s g" onclick="refresh()">Refresh</button>
+      <button class="btn s g" onclick="logout()">Logout</button></div>
+    <div class="tabs"><button class="tab on" data-t="Dashboard">Dashboard</button><button class="tab" data-t="Products">Products</button><button class="tab" data-t="Banners">Banners</button><button class="tab" data-t="Orders">Orders</button><button class="tab" data-t="Settings">Settings</button></div>
+  </div>
+  <main id="main"></main>
+  <button class="btn fab" id="fab" onclick="addNew()">+ Add</button>
+</div>
+
+<div class="ov" id="ov"><div id="form"></div></div>
+<div id="busy"><span id="busyT">Please wait...</span></div>
+
+<script src="admin.js?v=3"></script>
+</body>
+</html>
